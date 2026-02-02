@@ -6,7 +6,7 @@ const app = express();
 const SECRET_KEY = "supersecretadmin";
 const JWT_SECRET = "your_jwt_secret";
 
-app.use(express.json());
+app.use(express.json()); 
 
 const verifyJWT = (req, res, next) => {
   const token = req.headers["authorization"];
